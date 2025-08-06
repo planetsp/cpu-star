@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/rock/Documents/dev/cpu-star/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
